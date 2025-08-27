@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Eliminación de Cuenta</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #d9534f; /* Un color rojo para indicar una acción destructiva */
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+        }
+        .checkbox-container {
+            margin-bottom: 20px;
+        }
+        .btn-submit {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #d9534f;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+        }
+        .btn-submit:hover {
+            background-color: #c9302c;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Solicitud de Eliminación de Cuenta</h1>
+        <p>
+            Usa este formulario para solicitar la eliminación permanente de tu cuenta y todos los datos asociados con ella en nuestra aplicación.
+            Esta acción es <strong>irreversible</strong>.
+        </p>
+        <p>
+            Una vez que envíes la solicitud, procesaremos tu petición en un plazo de 72 horas y te enviaremos una confirmación por correo electrónico.
+        </p>
+
+        <p>
+            Revisa la información dentro de la app en la sección de información.
+        </p>
+
+        <form action="mailto:emoor.tech@gmail.com" method="post" enctype="text/plain">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="Correo del Usuario" placeholder="El correo con el que te registraste" required>
+
+            <label for="name">Nombre de usuario:</label>
+            <input type="text" id="name" name="Nombre de Usuario" placeholder="Tu nombre en la aplicación" required>
+
+            <div class="checkbox-container">
+                <input type="checkbox" id="confirmacion" name="Confirmacion" value="SI" required>
+                <label for="confirmacion">
+                    Entiendo que esta acción es permanente y que todos mis datos serán eliminados.
+                </label>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Solicitud de Eliminación</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
